@@ -1,0 +1,8 @@
+db.sqlite3
+README.md
+venv
+phones/__pycache__
+main/__pycache__
+phones/management/__pycache__
+phones/migrations/__pycache__
+phones/management/commands/__pycache__
